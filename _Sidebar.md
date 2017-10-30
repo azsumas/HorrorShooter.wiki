@@ -1,3 +1,3 @@
 - [General Overview](General-Overview)
-- [Assets Needed](Assets-Needed)
+- [Project Description](Project-Description)
 - [Assets Needed](Assets-Needed)
