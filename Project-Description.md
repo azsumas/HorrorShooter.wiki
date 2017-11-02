@@ -23,11 +23,33 @@ All the resources all focus on the energy and the ammo.
 
 The energy works as a battery and as an HP bar. Using the torch of the armor will consume energy. Receiving damage from the enemies will consume energy.  If the energy goes to 0, the player will die on the next hit and won't be able to use the armor functions (Torch, HUD, AI…)
 
-Shooting with the weapon consume ammo. If the ammo goes out the player won’t be able to shoot. The ammo can be regenerated with ammo packages located around the map. The energy can also be regenerated with energy packages located around the map. 
+Shooting with the weapon consume ammo. If the ammo goes out the player won’t be able to shoot. The ammo can be regenerated with ammo packages located around the map. The energy can also be regenerated with energy packages located around the map.
 
-Punishments and feedbacks:
-- Punishment: When you receive damage from a monster, you will see an immediate reaction on the HUD. If you go out of energy and you receive a hit, you will die and you will have to restart the game.  
-- Feedbacks: Being safe from an enemy that you have killed, or being safe on a safe zone. Obtaining energy or ammo exploring the map.  
+### Camera, character, control. 
+
+- Camera: As the game is a first person shooter, the camera shows us the vision of the player inside the game. It can be moved with the mouse, but is limited to certain rotation in the Y axis. If some enemy hits the player, the camera must react with a shake. If some enemy hits the player from a blind point, the camera must shake starting from where the hit comes. 
+
+- Character: The character can walk, run and move stealthy. The character can also jump. While he does this action, he can shoot. The shoot can be from the initial weapon state (from the hip), or can be while the character is aiming. The character can reload the weapon if he has ammunition packs. He can also turn on/off a torch. 
+
+- Control: The player can interact with the game throw a keyboard. 
+  - Camera controls: Mouse Axis. 
+  - Moving the character: "W,A,S,D" as Axis.
+  - Running: "W,A,S,D" + "Shift". 
+  - Stealthy: "W,A,S,D" + "Control".    
+  - Shoot: Mouse button 1.
+  - Aim: Mouse button 2.
+  - Reload: "R".
+  - Jump: "Space". 
+  - Torch On/Off: "T".
+ 
+
+### Types of fun:
+
+- Discovery / Narrative: The game has a hidden story that the player can discover if he investigates the level. It is not necessary to understand or discover the story to advance, but it helps the player to understand what is happening.
+
+- Challenge: The game is not easy, so reaching a safe area the player will be gratified knowing that he has overcome a challenge.
+
+- Triumph | Wild: If the player manages to advance he will have killed certain dangerous enemies and, in case of completing the game, he will have defeated a really powerful enemy, so he will feel a triumphant.
 
 ### Enemies.
 - Standard Enemy: Standard enemy of the game, neither too fast nor too slow, with melee attacks. It doesn’t die with one hit but it’s not a tank. It detects the player with his vision. He can be on a lay off mode  where he won’t attack anyone but he can reactivate in any time. 
@@ -39,5 +61,7 @@ Punishments and feedbacks:
 ### Boss.
 The boss is like a giant robotic bear. 
 - Phase 1: The boss tends to run around the room, after some seconds he attacks charging the player in a tackle. The player can protect himself by putting himself behind a wall, but the wall breaks after the tackle. 
+
 - Phase 2: The boss detaches his protection from the front arms and begins to attack with his claws (like a bear). When he is attacking with the arms the boss leaves his chest exposed and can be attacked more easily. As he is more aggressive the player must maintain distances and protect himself with the remaining walls.
+
 - Phase 3: The boss detaches his pectoral protection. He becomes even more aggressive and charges against the player more often. As the boss is in his last phase he combines his charges and his claws. The player will not be able to flee so he must shoot the exposed chest to do the maximum damage possible, stop the boss and gain distance for another charge.
