@@ -65,3 +65,9 @@ The boss is like a giant robotic bear.
 - Phase 2: The boss detaches his protection from the front arms and begins to attack with his claws (like a bear). When he is attacking with the arms the boss leaves his chest exposed and can be attacked more easily. As he is more aggressive the player must maintain distances and protect himself with the remaining walls.
 
 - Phase 3: The boss detaches his pectoral protection. He becomes even more aggressive and charges against the player more often. As the boss is in his last phase he combines his charges and his claws. The player will not be able to flee so he must shoot the exposed chest to do the maximum damage possible, stop the boss and gain distance for another charge.
+
+### Flow and Microflow. 
+
+The ambient of the game will immerse the player into the game. As this is not an easy game, the hardcore players will find it more immersive and they will enter in the flow area more easily. The game will give to the player some control zones to relax, but after the player will enter in an arousal zone where the payer must play the best he can. 
+
+Is in that arousal zone where the game will offer to the player microflow zones, making the player kill or avoid dangerous enemies to survive, raising the tension of the gameplay right before giving the player another control state. 
