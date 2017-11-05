@@ -82,4 +82,11 @@ You can always see the energy packages distinguished from the environment. | If 
 You can have unlimited ammo packages if you find them. | You have limited ammo. 
 You can find energy packages that give you energy. | The energy bar goes down easily. 
 You can kill the enemies easily. | The enemies are dangerous. 
-You can kill or avoid all the enemies with different forms. | There are 3 types of enemies with different intelligence. 
+You can kill or avoid all the enemies with different forms. | There are 3 types of enemies with different intelligence.
+
+### Game Flow.
+#### Menu Flow:
+![Image of menu flow](https://github.com/azsumas/HorrorShooter/blob/Develop/WikiResources/Screens_Flow.png) 
+
+#### In Game Flow:
+![Image of menu flow](https://github.com/azsumas/HorrorShooter/blob/Develop/WikiResources/InGame_Flow.png)  
