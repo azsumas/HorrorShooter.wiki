@@ -71,3 +71,15 @@ The boss is like a giant robotic bear.
 The ambient of the game will immerse the player into the game. As this is not an easy game, the hardcore players will find it more immersive and they will enter in the flow area more easily. The game will give to the player some control zones to relax, but after the player will enter in an arousal zone where the payer must play the best he can. 
 
 Is in that arousal zone where the game will offer to the player microflow zones, making the player kill or avoid dangerous enemies to survive, raising the tension of the gameplay right before giving the player another control state. 
+
+### Feedback.
+
+REWARD | PUNISHMENT
+-------|-----------
+The torch give you vision. | The energy bar goes down with the torch.
+You can receive various hits and don’t die. | The energy bar goes down if you get hit. 
+You can always see the energy packages distinguished from the environment. | If you don't have energy you don’t have HUD.
+You can have unlimited ammo packages if you find them. | You have limited ammo. 
+You can find energy packages that give you energy. | The energy bar goes down easily. 
+You can kill the enemies easily. | The enemies are dangerous. 
+You can kill or avoid all the enemies with different forms. | There are 3 types of enemies with different intelligent. 
