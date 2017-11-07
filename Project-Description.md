@@ -86,7 +86,7 @@ You can kill or avoid all the enemies with different forms. | There are 3 types 
 
 ### Game Flow.
 #### Menu Flow:
-![Image of menu flow](https://github.com/azsumas/HorrorShooter/blob/Develop/WikiResources/screens_flow.png) 
+![Image of menu flow](https://github.com/azsumas/HorrorShooter/blob/master/WikiResources/screens_flow.png) 
 
 #### In Game Flow:
-![Image of menu flow](https://github.com/azsumas/HorrorShooter/blob/Develop/WikiResources/ingame_flow.png)  
+![Image of menu flow](https://github.com/azsumas/HorrorShooter/blob/master/WikiResources/ingame_flow.png)  
