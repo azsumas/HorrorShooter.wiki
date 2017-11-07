@@ -37,10 +37,10 @@ Windows PC.
     - Assets Modeling.
     - Coding.
 ### Influences.
-- Silent Hill, 31-1-1999, PSX.
-- System Shock, 26-4-1994, DOS/Macintosh. 
-- Amnesia, 08/09/2010, Windows, OS X, Linux, PS4 (2016).
-- Cry of Fear, 25/04/2013, Windows PC.
+- Silent Hill, 31-1-1999, PSX.  https://en.wikipedia.org/wiki/Silent_Hill
+- System Shock, 26-4-1994, DOS/Macintosh. http://store.steampowered.com/app/410710/System_Shock_Enhanced_Edition/
+- Amnesia, 08/09/2010, Windows, OS X, Linux, PS4 (2016). https://www.amnesiagame.com/#main
+- Cry of Fear, 25/04/2013, Windows PC. https://www.cry-of-fear.com/
 
 ### Elevator Pitch.
 First person shooter survival horror full of dark path and squeaky noises, a few bullets, a battered armor and robotic monsters waiting in the darkness.
