@@ -11,7 +11,7 @@ There aren’t social decisions.
 There are exchanges of resources, energy for light and survival capacity. 
 Risk vs Rewards. The player can find optional paths and rooms where he can find enemies, resources or nothing. The decision is based on taking the risk of getting new resources but having to fight or even die, or simply keep moving alone. 
 
-### What makes our game unique? 
+### What makes our game unique
 - Futuristic and dark ambience.
 - Half organic enemies half robots.
 - Action and fear alike.
