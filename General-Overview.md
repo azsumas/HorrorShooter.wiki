@@ -1,5 +1,5 @@
 # System Hazard
-![Image of Logo](https://github.com/azsumas/HorrorShooter/blob/master/WikiResources/logo_02.png) 
+![Image of Logo](https://github.com/azsumas/HorrorShooter/blob/master/WikiResources/logo.png) 
 ### Theme/Localization/Genre
 
 Our game is a survival-FPS for windows, with a real time combat and a single plot available.
