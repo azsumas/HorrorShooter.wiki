@@ -31,7 +31,7 @@ Shooting with the weapon consume ammo. If the ammo goes out the player won’t b
 
 - Character: The character can walk, run and move stealthy. The character can also jump. While he does this action, he can shoot. The shoot can be from the initial weapon state (from the hip), or can be while the character is aiming. The character can reload the weapon if he has ammunition packs. He can also turn on/off a torch. 
 
-- Control: The player can interact with the game throw a keyboard. 
+- Control: The player can interact with the game through a keyboard. 
   - Camera controls: Mouse Axis. 
   - Moving the character: "W,A,S,D" as Axis.
   - Running: "W,A,S,D" + "Shift". 
