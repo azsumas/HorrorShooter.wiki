@@ -40,8 +40,12 @@ Shooting with the weapon consume ammo. If the ammo goes out the player won’t b
   - Aim: Mouse button 2.
   - Reload: "R".
   - Jump: "Space". 
-  - Torch On/Off: "T".
- 
+  - Lantern On/Off: "F".
+
+### HUD
+Our HUD simulates a the inside of a futuristic helmet. 
+
+The most important information for the player is his energy level. Therefore the energy level is represented as an horizontal bar situated in the top zone of the HUD.
 
 ### Types of fun
 
