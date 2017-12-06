@@ -47,6 +47,10 @@ Our HUD simulates a the inside of a futuristic helmet.
 
 The most important information for the player is his energy level. Therefore the energy level is represented as an horizontal bar situated in the top zone of the HUD.
 
+As the most important information for the player is his energy, the way to recover energy is also important, thats why the radar, the tool that the player has for know where to pick energy, is located on the top left side of the screen.
+
+There is only one more resource for the player, and that is his ammunition. Since we want a diegetic interface, the ammunition is directly in the weapon. But as the player can not see the ammunition while aiming, if the is aiming the ammunition appears as an element of the sight. 
+
 ### Types of fun
 
 - Discovery / Narrative: The game has a hidden story that the player can discover if he investigates the level. It is not necessary to understand or discover the story to advance, but it helps the player to understand what is happening.
